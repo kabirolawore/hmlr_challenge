@@ -69,7 +69,7 @@ hmlr_challenge/
 
 ### 1 — System dependencies
 
-Tesseract OCR and Poppler must be installed before the Python packages:
+Tesseract OCR must be installed before the Python packages:
 
 ```bash
 # Ubuntu / Debian
