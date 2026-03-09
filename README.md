@@ -131,7 +131,7 @@ Page, Doc Class,                        Application Numbers,     Applicant Names
 
 ## Notes on OCR quality
 
-Scan quality varies across document vintages:
+Scan quality varies across document quality:
 
 - **Modern documents (post-1990)** are typically clear; Tesseract achieves
   better character accuracy.
