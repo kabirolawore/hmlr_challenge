@@ -73,10 +73,10 @@ Tesseract OCR must be installed before the Python packages:
 
 ```bash
 # Ubuntu / Debian
-sudo apt install tesseract-ocr poppler-utils
+sudo apt install tesseract-ocr
 
 # macOS (Homebrew)
-brew install tesseract poppler
+brew install tesseract
 ```
 
 ### 2 — Python dependencies
